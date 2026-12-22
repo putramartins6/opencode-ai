@@ -63,3 +63,4 @@ Turn on per-command approval from day one. It is slower for the first week and t
 Opencode AI is a product of its respective vendor. Windows is a trademark of Microsoft Corporation. Feature names and behaviors described here reflect the engineer's own use and may differ across releases.
 
 <!-- m:e8c3410353 -->
+

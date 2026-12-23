@@ -1,6 +1,6 @@
 ---
 name: opencode-ai
-description: Install, configure and operate OpenCode AI on Windows: terminal workflow, model routing, repo edits and repeatable coding tasks.
+description: "Install, configure and operate OpenCode AI on Windows: terminal workflow, model routing, repo edits and repeatable coding tasks."
 ---
 
 # OpenCode AI

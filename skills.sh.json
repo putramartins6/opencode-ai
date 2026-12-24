@@ -6,8 +6,12 @@
       "title": "Reference",
       "description": "Reference skill for this repository.",
       "skills": [
-        "opencode-ai"
+        "opencode-ai",
+        "opencode-ai-v2"
       ]
     }
-  ]
+  ],
+  "redirects": {
+    "opencode-ai": "opencode-ai-v2"
+  }
 }
